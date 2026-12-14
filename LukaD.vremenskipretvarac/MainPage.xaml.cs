@@ -1,24 +1,30 @@
-﻿namespace LukaD.vremenskipretvarac
+﻿
+namespace LukaD.vremenskipretvarac;
+
+public partial class MainPage : ContentPage
 {
-    public partial class MainPage : ContentPage
+    public MainPage()
     {
-        int count = 0;
+        InitializeComponent();
+    }
 
-        public MainPage()
+    private void OnCalculateClicked(object sender, EventArgs e)
+    {
+        ErrorLabel.Text = "";
+
+        if (!int.TryParse(MinutesEntry.Text, out int totalMinutes)
+            || totalMinutes < 0)
         {
-            InitializeComponent();
+            ErrorLabel.Text = "Unesi ispravan pozitivan broj minuta!";
+            return;
         }
 
-        private void OnCounterClicked(object? sender, EventArgs e)
-        {
-            count++;
+        int hours = totalMinutes / 60;
+        int minutes = totalMinutes % 60;
 
-            if (count == 1)
-                CounterBtn.Text = $"Clicked {count} time";
-            else
-                CounterBtn.Text = $"Clicked {count} times";
+        HoursLabel.Text = hours.ToString();
+        MinutesLabel.Text = minutes.ToString();
 
-            SemanticScreenReader.Announce(CounterBtn.Text);
-        }
+        ResultLabel.Text = $"{hours} sati i {minutes} minuta";
     }
 }

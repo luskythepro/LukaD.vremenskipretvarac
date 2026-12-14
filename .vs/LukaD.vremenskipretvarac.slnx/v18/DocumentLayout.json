@@ -1,12 +1,54 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Racunalo01\\source\\repos\\LukaD.vremenskipretvarac\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DA463-F814-1DE5-6147-9BC6B9B98896}|LukaD.vremenskipretvarac\\LukaD.vremenskipretvarac.csproj|c:\\users\\racunalo01\\source\\repos\\lukad.vremenskipretvarac\\lukad.vremenskipretvarac\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DA463-F814-1DE5-6147-9BC6B9B98896}|LukaD.vremenskipretvarac\\LukaD.vremenskipretvarac.csproj|solutionrelative:lukad.vremenskipretvarac\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E3DA463-F814-1DE5-6147-9BC6B9B98896}|LukaD.vremenskipretvarac\\LukaD.vremenskipretvarac.csproj|c:\\users\\racunalo01\\source\\repos\\lukad.vremenskipretvarac\\lukad.vremenskipretvarac\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E3DA463-F814-1DE5-6147-9BC6B9B98896}|LukaD.vremenskipretvarac\\LukaD.vremenskipretvarac.csproj|solutionrelative:lukad.vremenskipretvarac\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Racunalo01\\source\\repos\\LukaD.vremenskipretvarac\\LukaD.vremenskipretvarac\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "LukaD.vremenskipretvarac\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Racunalo01\\source\\repos\\LukaD.vremenskipretvarac\\LukaD.vremenskipretvarac\\MainPage.xaml.cs",
+              "RelativeToolTip": "LukaD.vremenskipretvarac\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:06:04.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Racunalo01\\source\\repos\\LukaD.vremenskipretvarac\\LukaD.vremenskipretvarac\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "LukaD.vremenskipretvarac\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Racunalo01\\source\\repos\\LukaD.vremenskipretvarac\\LukaD.vremenskipretvarac\\AppShell.xaml.cs",
+              "RelativeToolTip": "LukaD.vremenskipretvarac\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T15:06:00.541Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

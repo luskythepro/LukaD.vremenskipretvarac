@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LukaD.vremenskipretvarac")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+b878ff3112ed3c918382a6ba62bd36489f131c8e")]
 [assembly: System.Reflection.AssemblyProductAttribute("LukaD.vremenskipretvarac")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LukaD.vremenskipretvarac")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
